@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/gearup
+
+  application:
+    name: gearup-backend
+
+  jackson:
+    serialization:
+      indent-output: true
+
+jwt:
+  secret: dGhpc2lzYXZlcnlzZWN1cmVzZWNyZXRrZXlmb3JnZWFydXBwcm9qZWN0bXVzdGJlYXRsZWFzdDI1NmJpdHM=
+  expiration: 86400000
